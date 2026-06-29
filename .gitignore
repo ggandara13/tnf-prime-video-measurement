@@ -44,3 +44,7 @@ Thumbs.db
 .env.local
 *.key
 *.pem
+
+# Reddit comment scrape caches (regenerable, large)
+reddit_cache_threads/
+reddit_cache_comments/

@@ -1,0 +1,6 @@
+field,n,matches,agreement
+attention_stage,52,52,1.0
+topic,52,50,0.9615384615384616
+sentiment,52,50,0.9615384615384616
+friction_present,52,51,0.9807692307692307
+watch_intent,52,52,1.0
